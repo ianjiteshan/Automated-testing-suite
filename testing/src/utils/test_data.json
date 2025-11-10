@@ -1,0 +1,40 @@
+{
+  "users": {
+    "valid_user": {
+      "email": "testuser@example.com",
+      "password": "TestPassword123!",
+      "name": "Test User"
+    },
+    "invalid_user": {
+      "email": "invalid@example.com",
+      "password": "WrongPassword123!"
+    }
+  },
+  "products": {
+    "product_1": {
+      "name": "Laptop",
+      "category": "Electronics",
+      "price": 999.99,
+      "description": "High-performance laptop"
+    },
+    "product_2": {
+      "name": "Wireless Mouse",
+      "category": "Accessories",
+      "price": 29.99,
+      "description": "Ergonomic wireless mouse"
+    },
+    "product_3": {
+      "name": "USB-C Cable",
+      "category": "Cables",
+      "price": 9.99,
+      "description": "High-speed USB-C charging cable"
+    }
+  },
+  "checkout": {
+    "shipping_address": "123 Main Street, Springfield, IL 62701",
+    "payment_method": "credit_card",
+    "card_number": "4111111111111111",
+    "card_expiry": "12/25",
+    "card_cvv": "123"
+  }
+}
